@@ -1,0 +1,49 @@
+{
+  "name": "inspect",
+  "displayName": "Inspect - Image Layer Explorer",
+  "description": "Deeply inspect container image structure, file system, and space efficiency",
+  "version": "0.1.0",
+  "publisher": "inspect",
+  "license": "Apache-2.0",
+  "icon": "icon.png",
+  "engines": {
+    "podman-desktop": ">=1.0.0"
+  },
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "inspect.analyzeImage",
+        "title": "Inspect: Analyze Image Layers"
+      }
+    ],
+    "menus": {
+      "dashboard/image": [
+        {
+          "command": "inspect.analyzeImage",
+          "title": "Inspect Layers"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "vite build",
+    "watch": "vite build --watch",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "format:check": "prettier --check \"src/**/*.ts\"",
+    "format:fix": "prettier --write \"src/**/*.ts\""
+  },
+  "dependencies": {
+    "@podman-desktop/api": "^1.0.0",
+    "tar-stream": "^3.1.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/tar-stream": "^3.1.3",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.0",
+    "vite": "^7.2.2",
+    "vitest": "^4.0.10"
+  }
+}

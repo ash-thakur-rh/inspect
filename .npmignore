@@ -1,0 +1,14 @@
+src/
+node_modules/
+.vscode/
+*.log
+.DS_Store
+*.tsbuildinfo
+coverage/
+.git
+.gitignore
+tsconfig.json
+vite.config.ts
+.prettierrc
+DEVELOPMENT.md
+CONTRIBUTING.md
